@@ -4,17 +4,17 @@ This repository contains scripts for processing and analyzing untargeted LC-MS l
 
 ## Overview
 
-The pipeline processes lipidomics data from positive and negative ion modes, annotates lipids using the LIPID MAPS database, and generates analysis-ready datasets for biomarker discovery.
+The pipeline processes lipidomics data from positive and negative ion modes, annotates lipids using the LIPID MAPS database, and generates analysis ready datasets for biomarker discovery.
 
 ## Scripts
 
 ### Core Annotation Scripts
-- **`lipidomics_annotation_fast.py`** - Fast lipid annotation using text-based SDF parsing
-- **`lipidomics_annotation.py`** - Original lipid annotation using RDKit (slower but more robust)
+- **`lipidomics_annotation_fast.py`** - Fast lipid annotation using text based SDF parsing
+- **`lipidomics_annotation.py`** - Original lipid annotation using RDKit which was quite slow
 
 ### Data Processing Scripts
 - **`merge_lipidomics_with_annotations.py`** - Combines raw intensity data with lipid annotations
-- **`generate_final_merged_lipidomics.py`** - Creates final analysis-ready dataset with lipid categories
+- **`generate_final_merged_lipidomics.py`** - Creates final analysis ready dataset with lipid categories
 - **`combine_lipidomics_modes.py`** - Combines positive and negative mode data
 - **`generate_categorized_lipidomics.py`** - Assigns lipid classes and subclasses
 - **`generate_lipid_class_subclass.py`** - Generates lipid classification data
@@ -81,11 +81,3 @@ python generate_final_merged_lipidomics.py
 - `ST003196Final_Merged.csv` - Final analysis-ready dataset
 - `ST003196_Categorized.csv` - Categorized lipid data
 
-## Citation
-
-If you use this pipeline in your research, please cite:
-[Your paper citation here]
-
-## License
-
-[Your license information here] 
